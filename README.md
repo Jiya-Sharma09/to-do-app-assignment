@@ -26,11 +26,11 @@ A clean, single-screen Flutter To-Do app with in-memory state, light/dark themin
    The APK will be at `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Flutter Version Used
-Flutter 3.x (stable channel), Dart SDK ^3.4.0
+Flutter 3.x (stable channel), Dart SDK ^3.12.1
 
 ## Packages Used
-- `provider: ^6.1.2` — used for light/dark theme state management (`ThemeProvider` as a `ChangeNotifier`, consumed via `Consumer`/`context.watch`)
-- `cupertino_icons` — default template dependency
+- `provider: ^6.1.5+1` — used for light/dark theme state management (`ThemeProvider` as a `ChangeNotifier`, consumed via `Consumer`/`context.watch`)
+- `cupertino_icons: ^1.0.8` — default template dependency
 
 ## Project Structure
 ```
@@ -64,4 +64,4 @@ Typically using `http` or `dio` inside an async method, wrapped in try/catch, up
 It's the project's manifest — it declares the app's name, version, SDK constraints, dependencies/dev dependencies, and assets (fonts, images), and is what `flutter pub get` reads to fetch packages.
 
 **6. Which Flutter project or feature have you worked on that you are most proud of, and what was your contribution?**
-I'm most proud of an AI-powered notes app I'm currently building solo — a Node.js/Express/Prisma/PostgreSQL backend with JWT auth and Gemini-powered summarization and revision Q&A endpoints, paired with a Flutter frontend using Provider for state management. I designed and built the entire backend myself (schema, auth, rate-limiting, AI integration) and am now building out the frontend, which has given me a much deeper understanding of full-stack ownership than working on just one layer. I've also worked on Trackster, an AI-powered task management app (Flutter, Firebase, Gemini API), where I contributed the Flutter frontend.
+On Trackster, an AI-powered task management app, I worked on the Flutter frontend, using Provider for state management. I integrated the Gemini API directly on the frontend, including managing in-context memory for chat interactions, and handled state synchronization so that UI elements like charts stayed in sync with the underlying data in real time. I'm even more proud of an AI-powered notes app I'm currently building solo, where I've built the backend myself (Node.js/Express/Prisma/PostgreSQL with Gemini-powered summarization) and am now working on the Flutter frontend.
